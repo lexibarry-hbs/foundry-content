@@ -744,3 +744,17 @@ footer {
   .resource-grid { grid-template-columns:1fr; }
 }
 
+/* Library: grouped sections */
+.library-toc { margin-top:32px; }
+.library-section { scroll-margin-top:24px; }
+.library-section-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+}
+.library-section-head .eyebrow { margin:0; }
+.section-count {
+  color:var(--muted);
+  font-size:13px;
+}
