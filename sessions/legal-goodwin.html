@@ -6,9 +6,20 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    // Respect a saved opt-out before GA loads (see js/consent.js)
+    var gaOptOut = false;
+    try { gaOptOut = localStorage.getItem('foundry-analytics-consent') === 'denied'; } catch (e) {}
+    if (gaOptOut) { window['ga-disable-G-XYT4RJJRSR'] = true; }
+    gtag('consent', 'default', {
+      analytics_storage: gaOptOut ? 'denied' : 'granted',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
     gtag('js', new Date());
     gtag('config', 'G-XYT4RJJRSR');
   </script>
+  <script src="../js/consent.js" defer></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Set up your startup the way investors expect | HBS Foundry</title>
