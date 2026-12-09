@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Google tag (GA4) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XYT4RJJRSR"></script>
+  <!-- Google tag (GA4) + Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZMJJPJCD24"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     // Respect a saved opt-out before GA loads (see js/consent.js)
     var gaOptOut = false;
     try { gaOptOut = localStorage.getItem('foundry-analytics-consent') === 'denied'; } catch (e) {}
-    if (gaOptOut) { window['ga-disable-G-XYT4RJJRSR'] = true; }
+    if (gaOptOut) { window['ga-disable-G-ZMJJPJCD24'] = true; }
     gtag('consent', 'default', {
       analytics_storage: gaOptOut ? 'denied' : 'granted',
       ad_storage: 'denied',
@@ -17,8 +17,11 @@
       ad_personalization: 'denied'
     });
     gtag('js', new Date());
-    gtag('config', 'G-XYT4RJJRSR');
+    gtag('config', 'G-ZMJJPJCD24');
+    // Google Tag Manager (loads after the consent defaults above)
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W3GW67CH"></script>
   <script src="js/consent.js" defer></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -27,6 +30,8 @@
   <link rel="stylesheet" href="css/styles.css?v=20261202-1">
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3GW67CH" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="hub-shell">
   <header class="hub-header">
     <a href="index.html" aria-label="HBS Foundry home"><img class="logo" src="assets/hbs-foundry-logo.svg" alt="Harvard Business School Foundry"></a>
