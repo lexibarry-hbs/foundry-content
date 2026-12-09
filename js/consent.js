@@ -3,7 +3,7 @@
    before GA loads; this file shows the notice and saves the visitor's choice. */
 (function () {
   var KEY = 'foundry-analytics-consent';
-  var GA_ID = 'G-XYT4RJJRSR';
+  var GA_ID = 'G-ZMJJPJCD24';
   var PRIVACY_URL = 'https://www.hbs.edu/about/campus-and-culture/policies/privacy';
 
   function getChoice() {
