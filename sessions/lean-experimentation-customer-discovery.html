@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (GA4) + Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZMJJPJCD24"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Respect a saved opt-out before GA loads (see js/consent.js)
+    var gaOptOut = false;
+    try { gaOptOut = localStorage.getItem('foundry-analytics-consent') === 'denied'; } catch (e) {}
+    if (gaOptOut) { window['ga-disable-G-ZMJJPJCD24'] = true; }
+    gtag('consent', 'default', {
+      analytics_storage: gaOptOut ? 'denied' : 'granted',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-ZMJJPJCD24');
+    // Google Tag Manager (loads after the consent defaults above)
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W3GW67CH"></script>
+  <script src="../js/consent.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Test your riskiest assumptions with real customers | HBS Foundry</title>
+  <meta name="description" content="A recap of the HBS Foundry Bootcamp session on Lean Experimentation and Customer Discovery with Professor Tom Eisenmann: problem statements, interview guides, customer simulation, and test design.">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3GW67CH" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="wrap"><div class="inner">
+  <div class="hub-header">
+    <img class="logo" src="../assets/hbs-foundry-logo.svg" alt="Harvard Business School Foundry">
+    <nav class="hub-nav" aria-label="Primary">
+      <a href="../library.html">Content Library</a>
+    </nav>
+  </div>
+
+  <header class="hero">
+    <p class="eyebrow">Lean Experimentation and Customer Discovery Recap · December 10, 2026</p>
+    <h1>Test your riskiest assumptions with <span class="hl">real customers</span></h1>
+    <p class="standfirst">Harvard Business School Professor Tom Eisenmann reviews real Bootcamper work with Foundry AI agents to show how to run customer discovery interviews, test your riskiest assumptions, and design tests that could change your plan.</p>
+  </header>
+
+  <nav class="toc" aria-label="Sections">
+    <a href="#takeaways">Key Takeaways</a>
+    <a href="#framework">Apply the Framework</a>
+    <a href="#questions">Examples</a>
+    <a href="#apply">Do This Next</a>
+    <a href="#resources">More Resources</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+
+  <section class="s" id="takeaways">
+    <p class="eyebrow">Section 1</p>
+    <h2>Review the Key Takeaways</h2>
+    <div class="callout">
+      <div class="ct">How this session worked</div>
+      <p class="note">Professor Eisenmann tried a new format. Instead of a lecture, he reviewed work that Bootcamp founders completed with Foundry AI agents, chosen from 18 volunteer submissions. The lessons below apply to every founder, whether or not your work was picked.</p>
+    </div>
+    <div class="group">
+      <p class="eyebrow">Write Better Problem Statements</p>
+      <ul class="checks">
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Write one problem statement for each party your venture needs in order to work, such as a user, a buyer, and an operator. Professor Eisenmann encouraged founders to use the Foundry AI agent as many times as they need.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Focus on unmet needs, not features. If the “what they want” line reads like a list of what your product does, rewrite it.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Use the constraints line to name real adoption barriers, such as how customers get paid and which existing systems you have to work alongside.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Match your riskiest assumption to your problem statement. If one is about users and the other is about buyers, you may need a second statement.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Label the source of each claim: internal data, planned work, or hypothesis. Professor Eisenmann called this good discipline.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Treat the result as a hypothesis until you have validated it with real customers.</span></li>
+    </ul>
+    </div>
+    <div class="group">
+      <p class="eyebrow">Run Better Customer Interviews</p>
+      <ul class="checks">
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ask about specific past events, not hypotheticals or intentions. “Tell me about the last time…” gets you stories instead of guesses.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Start with the problem and save your solution for the end, or for a second interview. Tell people you will mostly listen, you are not selling, and they are free to criticize.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Choose two or three objectives for the time you have. If you can only get 15 minutes, cut objectives instead of rushing through them.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Interview the whole decision-making unit, not only the person who uses your product. Avoid defaulting to friends, family, and coworkers.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Use open-ended, non-leading questions. Ask why to find root causes, listen for emotion and frustration, and ask what people have tried and what they don’t love about it.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Name what could prove you wrong. Write your riskiest assumption as a hypothesis, and aim your questions at evidence that would disconfirm it.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Don’t push past surprises. When an answer opens something interesting, follow it, even if it means skipping part of your guide. Professor Eisenmann borrowed a phrase from Intuit founder Scott Cook: savor the surprises.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Add “Have I got that right?” when you restate what someone said. Restating can lead people, so give them a chance to correct you.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Close by asking who else you should speak to and whether you can follow up.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Keep interviewing until you stop being surprised. As few as 3 to 5 well-matched interviews in one segment may be enough, and some segments take 10 to 15.</span></li>
+    </ul>
+    </div>
+    <div class="group">
+      <p class="eyebrow">Use Foundry AI Agents With Care</p>
+      <ul class="checks">
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Expect agreement. AI models are built to keep you engaged, so they tend to agree with you, even though Foundry works to tone this down. Push back, and ask what’s weakest before you save.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your frame shapes the exchange. One founder told the agent not to answer hypotheticals, and it followed that instruction closely. Set your frame on purpose.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Use the Customer Simulation Agent to rehearse. Give it a detailed, realistic persona, set the difficulty from easy to hard, and use its debrief to find leading questions and plan your timing.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Don’t treat simulated answers as evidence. The agent can’t validate your assumptions or show what real customers will do, so don’t quote it.</span></li>
+    </ul>
+    </div>
+    <div class="group">
+      <p class="eyebrow">Design Tests That Can Change Your Plan</p>
+      <ul class="checks">
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Test only what could change your plan. If you wouldn’t change course based on the result, skip the test.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Look for proxies when you can’t test directly. Net promoter score or feature use can stand in for repeat use while you wait for time to pass.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Watch for lock-in, and weigh what a test reveals about your business. Too many founders are too careful about staying in stealth, though protecting proprietary IP can be a good reason.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Set pass and fail thresholds before you run the test.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Test with the right people: the whole decision-making unit, and enough of them.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Test one thing at a time when you can, so you can tell what caused the result.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Go fast. Find out quickly whether you are on the right track.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Stay frugal. Spend only what you need to get a rigorous result.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Be careful what you promise. Think about what you owe people when your product doesn’t exist yet.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ask about false positives and false negatives. Friends, family, and enthusiastic early adopters can give false positives. A poorly designed test can give false negatives.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Move from what people say to what they do, then go back and ask why when their behavior surprises you.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Polish only as much as you need for reliable data. If customers expect polish, deliver it.</span></li>
+    </ul>
+    </div>
+  </section>
+
+  <section class="s" id="framework">
+    <p class="eyebrow">Section 2</p>
+    <h2>Apply What You Learned With Foundry AI</h2>
+    <ol class="steps">
+      <li class="step">
+        <span class="n">1</span>
+        <div>
+          <div class="st">Draft a problem statement for each party</div>
+          <p>Use the Problem Statement agent. Keep it to needs instead of features, name the adoption barriers, and ask the agent what’s weakest before you save.</p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="n">2</span>
+        <div>
+          <div class="st">Build your interview guide</div>
+          <p>Use the Interview Guide agent. Set two or three objectives, ask about past events, and save your solution for the end.</p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="n">3</span>
+        <div>
+          <div class="st">Rehearse with the Customer Simulation Agent</div>
+          <p>Give it a realistic persona and a difficulty level. Use the debrief to find leading questions, and don’t treat the answers as evidence.</p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="n">4</span>
+        <div>
+          <div class="st">Design a test with a pass and fail threshold</div>
+          <p>Use the test design principles above as a checklist. TestDesigner is the fourth Foundry AI agent in this workshop.</p>
+        </div>
+      </li>
+      <li class="step">
+        <span class="n">5</span>
+        <div>
+          <div class="st">Take it to real customers</div>
+          <p>Everything from an agent is practice. Real interviews and real tests produce the evidence.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="s" id="questions">
+    <p class="eyebrow">Section 3</p>
+    <h2>Learn From Examples in the Session</h2>
+    <p class="note">Descriptions are general and leave out founder names. Founders volunteered their work for the session.</p>
+    <div class="qa-tools"><button class="linkbtn" type="button" id="openAll">Expand all</button><button class="linkbtn" type="button" id="closeAll">Collapse all</button></div>
+    <div class="group">
+      <details open><summary>Problem statement for a two-sided healthcare tool<span class="pm"></span></summary><p>A founder building an AI tool for clinics tested the Problem Statement agent. Professor Eisenmann praised the way the founder labeled the source of every claim.</p><p>The founder removed one tiny group from a broad segment, and the agent called that a “great clarification.” It wasn’t. Professor Eisenmann used the moment to show how an agent can agree too easily.</p><p>The founder’s riskiest assumption was about patients, but the problem statement was about clinicians. Professor Eisenmann suggested separate statements for the patient, the clinician, and the practice operator.</p><p>He also pointed to how clinics get paid. A product that frees up capacity helps a clinic with a backlog, and could cost a clinic that is looking for more patients.</p></details>
+      <details><summary>Interview guide for an at-home screening device<span class="pm"></span></summary><p>A founder used the Interview Guide agent and then asked it to run a simulated interview. Professor Eisenmann noted that the agent wasn’t built for that, and said he has passed the idea of building that step into the process to the design team.</p><p>The first draft was full of hypotheticals. The agent pushed back, and the founder rebuilt the guide around specific past events, such as the last time a clinic called a patient back and the result turned out to be benign.</p><p>The practice interview surfaced a new question: who actually acts on the device’s alert? Professor Eisenmann noted that several different people could, which means interviewing a bigger decision-making unit.</p><p>One question combined two different decision makers. Keep their hypotheses and questions separate, because their answers may differ.</p></details>
+      <details><summary>Interview guide for a home robot for new mothers<span class="pm"></span></summary><p>The founder stayed anchored in a specific past moment, named what could prove them wrong, said they weren’t selling anything, and saved the concept for the very end of the interview.</p><p>Professor Eisenmann’s view on a common question: one interview can cover both the problem and the solution if you cover the problem first and the solution last.</p><p>The founder limited interviews to 15 minutes because shorter asks are easier to book. Professor Eisenmann suggested that people who trust you and care about the topic may give much more time, though that depends on the situation.</p><p>The interview list left out the spouse, even though the product would contact the spouse. If a spouse reacts badly to the product, the mother may not welcome it either.</p></details>
+      <details><summary>Customer simulation for a healthy snack<span class="pm"></span></summary><p>The founder gave the Customer Simulation Agent a realistic, detailed persona. Professor Eisenmann noted that realistic detail helps the agent simulate well.</p><p>The agent pushed back on the founder’s assumption that cooking takes too long. The persona cooked on Sunday nights and enjoyed it. The founder changed both the assumption and the way they asked questions.</p><p>The debrief flagged leading questions. Professor Eisenmann agreed that asking whether someone would like the product leads, but felt several flagged restatements were fine as long as you add “Have I got that right?”</p><p>A missed opportunity: the persona mentioned a change in her body at a certain stage of life, and the founder moved on. Dig into moments like that.</p><p>The most useful answer, about time as a real cost, came at the very end. Get it in the middle next time, and probe it with real interviewees.</p></details>
+      <details><summary>Customer simulation and test plan for an on-demand drone business<span class="pm"></span></summary><p>The founder designed the simulation for realism, kept the learning goals from the persona, started with the outreach message a real client might get, set a 10-minute hard stop, and asked for blunt feedback.</p><p>The takeaway: clients don’t care who runs routine coordination. They care about having a human with a name to call when something goes wrong.</p><p>Professor Eisenmann also noted that the persona stayed with a vendor he could reach, even after a mistake. A good follow-up question is how bad a problem has to get before a client switches.</p><p>The founder’s test plan defined pass and fail: fewer than one in five jobs needing human help is a pass, and more than that means redesigning around human accountability. Professor Eisenmann liked the clear threshold.</p></details>
+    </div>
+  </section>
+
+  <section class="s" id="apply">
+    <p class="eyebrow">Section 4</p>
+    <h2>Do This Before Next Week</h2>
+    <ul class="checks two">
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Write your riskiest assumption as a hypothesis, and write down what result would prove you wrong.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Run the Problem Statement agent for each party your venture needs. Ask what’s weakest, and push back if it agrees too easily.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Revise your interview guide so every question asks about a specific past event, with your solution saved for the end.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Rehearse one interview with the Customer Simulation Agent at a hard difficulty level, and read the debrief.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>List the whole decision-making unit for your venture, and book interviews beyond friends, family, and coworkers.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Set a pass and fail threshold before you run your next test.</span></li>
+    </ul>
+  </section>
+
+  <section class="s" id="resources">
+    <p class="eyebrow">Section 5</p>
+    <h2>Find More Resources</h2>
+    <ul class="resource-list">
+      <li>Read Professor Eisenmann’s article on 12 principles for designing tests of your problem and your solution. He asked the Foundry team to share it with the Bootcamp.</li>
+      <li>Revisit the four Foundry AI agents from the session: Problem Statement, Interview Guide, TestDesigner, and Customer Simulation Agent. Find TestDesigner and Customer Simulation Agent under Workspace › AI Agents.</li>
+    </ul>
+    <p class="note">Details are as shared in the session. Check the Foundry platform for current agent names and locations.</p>
+  </section>
+
+  <section class="s">
+    <p class="eyebrow">Section 6</p>
+    <h2>Take Your Next Steps</h2>
+    <ul class="checks">
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fill out the session survey. This was a new session format, and your feedback tells the Foundry team whether it works.</span></li>
+      <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="#006085" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Come back next week for the next Bootcamp session.</span></li>
+    </ul>
+  </section>
+
+  <section class="cta" id="contact">
+    <div>
+      <div class="t">Questions? Email us</div>
+      <div class="l">Contact the Foundry team if you have questions about the session or need follow-up support.</div>
+    </div>
+    <div class="email">
+      <a class="addr" id="addr" href="mailto:hbsfoundrysupport@hbs.edu">hbsfoundrysupport@hbs.edu</a>
+      <button class="copy" type="button" id="copyBtn">Copy</button>
+    </div>
+  </section>
+
+  <footer>HBS Foundry · Lean Experimentation and Customer Discovery Recap · Examples and guidance as shared in the December 10, 2026 session.</footer>
+</div></div>
+<script src="../js/main.js"></script>
+</body>
+</html>
